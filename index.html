@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Stopwatch</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Stopwatch</h1>
+
+    <!-- Keep everything inside one box. timeMain + timeMs are updated separately -->
+    <div id="display">
+      <span id="timeMain">00:00:00</span><span id="sep">:</span><span id="timeMs">000</span>
+    </div>
+
+    <div class="buttons">
+      <button id="start">Start</button>
+      <button id="pause">Pause</button>
+      <button id="lap">Lap</button>
+      <button id="reset">Reset</button>
+    </div>
+
+    <ul id="laps"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
